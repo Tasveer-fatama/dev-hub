@@ -1,0 +1,13 @@
+#card{
+    background-color: aliceblue;
+    height: 200px;
+    width: 250px;
+color: black;
+border-radius: 20px;
+margin: 20px;
+
+}
+#flex{
+    display: flex;
+    justify-content: center;
+}

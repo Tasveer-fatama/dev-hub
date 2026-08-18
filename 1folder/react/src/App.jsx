@@ -1,10 +1,12 @@
 import React from 'react'
-
+import Card from './component/card.jsx'
+import Button from './component/button.jsx'
 const App = () => {
   return (
-    <div>
-     <h1>we are learning react js</h1>
-    </div>
+    <>
+    <Card/>
+    <Button/>
+    </>
   )
 }
 
